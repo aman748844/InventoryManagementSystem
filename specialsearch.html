@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<form name=f method=post action=provider.jsp>
+<body class="Body" >
+<div class="navbar">
+<div class="subnav">
+<h1 class="h1"> Inventory Management System-Searching Section  </h1>
+<table>
+<tr align="left">
+	<th > Provider Detail </th>
+	<th> <select name=s class="Button2"> <option value=id> Provider id</option> <option value=nm> Name</option><option value=address> Address</select> </th>
+	<th> <input type=text name=t1 class="label"> </th>
+	<th> <input type=submit value=Search name=b1 class="Button1"> </th>
+	
+</th>
+</div>
+</div>
+
+</form>
+<form name=f method=post action=order1.jsp>
+
+<tr align="left">
+	<th>Order Detail </th>
+	<th> <select name=s class="Button2"> <option value=id> Order id</option><option value=date1>Date1</option></select> </th>
+	<th> <input type=text name=t1 class="label"> </th>
+	<th> <input type=submit value=Search name=b1 class="Button1"> </th>
+	
+</th>
+</div>
+</div>
+
+</form>
+
+
+<form name=f method=post action=orderdetail.jsp>
+
+<tr align="left">
+	<th> Orderdetail </th>
+	<th> <select name=s class="Button2"> <option value=id> Orderdetail id</option><option value=qty>Quantity</option><option value=adate1>aDate1</option><option value=rdate1>rDate1</option></select> </th>
+	<th> <input type=text name=t1 class="label"> </th>
+	<th> <input type=submit value=Search name=b1 class="Button1"> </th>
+	
+</th>
+
+</form>
+
+
+<form name=f method=post action=transfer.jsp>
+
+<tr align="left">
+	<th> Transfer </td>
+	<th> <select name=s class="Button2"> <option value=id> Transfer id</option><option value=qty>Quantity</option><option value=sdate1>SDate1</option><option value=rdate1>RDate1</option></select> </th>
+	<th> <input type=text name=t1 class="label"> </th>
+	<th> <input type=submit value=Search name=b1 class="Button1"> </th>
+	
+</th>
+
+</form>
+
+
+<form name=f method=post action=product.jsp>
+
+<tr align="left">
+	<th> Product </th>
+	<th> <select name=s class="Button2"> <option value=id> Product id</option><option value=barcode>Barcode</option><option value=name>Name</option><option value=desc1>Desc1</option><option value=category>Category</option><option value=qty>Quantity</option><option value=weight>Weight</option><option value=refrigerated>Refrigerated</option></select> </th>
+	<th> <input type=text name=t1 class="label"> </th>
+	<th> <input type=submit value=Search name=b1 class="Button1"> </th>
+	
+</th>
+
+</form>
+
+
+<form name=f method=post action=customer.jsp>
+
+<tr align="left">
+	<th> Customer </th>
+	<th> <select name=s class="Button2"> <option value=id> Customer id</option><option value=nm>Name</option><option value=address>Address</option></select> </th>
+	<th> <input type=text name=t1 class="label"> </th>
+	<th> <input type=submit value=Search name=b1 class="Button1"> </th>
+	
+</th>
+
+</form>
+
+
+<form name=f method=post action=delivery.jsp>
+
+<tr align="left">
+	<th> Delivery </th>
+	<th> <select name=s class="Button2"> <option value=id> Delivery id</option><option value=status>Status</option></select> </th>
+	<th> <input type=text name=t1 class="label"> </th>
+	<th> <input type=submit value=Search name=b1 class="Button1"> </th>
+	
+</th>
+
+</form>
+
+
+
+<form name=f method=post action=inventory.jsp>
+
+<tr align="left">
+	<th> Inventory </th>
+	<th> <select name=s class="Button2"> <option value=id> Inventory id</option><option value=qtyavail>QAvail</option><option value=Minstock>Minstock</option><option value=Maxstock>Maxstock</option></select> </th>
+	<th> <input type=text name=t1 class="label"> </th>
+	<th> <input type=submit value=Search name=b1 class="Button1"> </th>
+	
+</th>
+
+</form>
+
+
+<form name=f method=post action=deliverydetail.jsp>
+
+<tr align="left">
+	<th> Deliverydetail </th>
+	<th> <select name=s class="Button2"> <option value=id> Deliverydetail id</option><option value=qty>Quantity</option><option value=expdate>Expdate</option><option value=actdate>Actdate</option></select> </th>
+	<th> <input type=text name=t1 class="label"> </th>
+	<th> <input type=submit value=Search name=b1 class="Button1"> </th>
+	
+</th>
+
+</form>
+
+
+<form name=f method=post action=warehouse.jsp>
+
+<tr align="left">
+	<th> Warehouse </th>
+	<th> <select name=s class="Button2"> <option value=id> Warehouse id</option><option value=nm>Name</option><option value=isrefrigerated>Isrefrigerated</option></select> </th>
+	<th> <input type=text name=t1 class="label"> </th>
+	<th> <input type=submit value=Search name=b1 class="Button1"> </th>
+	
+</th>
+
+</form>
+
+
+<form name=f method=post action=location.jsp>
+
+<tr align="left">
+	<th> Location </th>
+	<th> <select name=s class="Button2"> <option value=id> Location id</option><option value=nm>Name</option><option value=address>Address</option></select> </th>
+	<th> <input type=text name=t1 class="label"> </th>
+	<th> <input type=submit value=Search name=b1 class="Button1"> </th>
+	
+</th>
+</div>
+</form>
+</table>
+
+<style>
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+
+
+.navbar a {
+  float: left;
+  font-size: 16px;
+  color: white;
+  text-align: center;
+  padding: 10px 10px;
+  text-decoration: none;
+  
+}
+
+.subnav {
+  float: bottom ;
+  overflow: hidden;
+}
+
+.subnav .subnavbtn {
+  font-size: 16px;  
+  border: none;
+  outline: none;
+  color: white;
+  padding: 8px 8px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+  cursor: pointer;
+}
+
+.navbar a:hover, .subnav:hover .subnavbtn {
+  background-color: red;
+     
+}
+
+
+.subnav .subnavbtn1 {
+  font-size: 16px;  
+  border: none;
+  outline: none;
+  color: white;
+  padding: 8px 8px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+  cursor: pointer;
+}
+.navbar a:hover, .subnav:hover .subnavbtn1 {
+  
+  box-shadow: 0 4px 6px 0 rgba(0,0,0,0.17),0 6px 8px 0 rgba(0,0,0,0.18);
+  background-color: blue;
+                
+}
+
+
+.subnav-content {
+  display: none;
+  position: absolute;
+  left: 0;
+  background-color: red;
+  width: 100%;
+  z-index: 1;
+}
+
+.subnav-content a {
+  float: left;
+  color: white;
+  text-decoration: none;
+}    
+
+.subnav-content a:hover {
+  background-color: #eee;
+  color: black;
+}
+
+.subnav:hover .subnav-content {
+  display: block;
+}
+
+.Body{
+    margin:110;
+    padding: 200;
+    background: url(search3.jpg);
+    background-size: cover;
+           
+    font-family: sans-serif;
+     
+}
+
+
+
+.Body { 
+   color: white; 
+   
+  } 
+
+.body1 { 
+   color: white; 
+  } 
+
+
+.label {
+            border: 4px solid #006;
+            border-style: groove;
+            
+            cursor: pointer;
+            display: block;
+            
+	    padding: 5px 5px;
+	   text-align: center;
+      }
+.h1{
+    margin: 10;
+    padding: 0 0 30px;
+    text-align: center;
+    font-size: 30px;
+}
+ 
+
+
+.Button1 {
+            border: 1px solid #9999FF;
+            background: #555;
+            border-style: groove;
+            border-top: 5px;
+            cursor: pointer;
+            font-size:1em;
+	    color:#fff;
+  	    float:left;
+	    padding:8px 8px   
+	     
+	    
+        }
+.Button1:hover {     
+                box-shadow: 0 4px 6px 0 rgba(0,0,0,0.17),0 6px 8px 0 rgba(0,0,0,0.18);
+                background-color: blue;       
+                
+   }
+       
+        
+     
+     .Button2 {  
+            border: 1px solid #9999FF;
+            background: #555;
+            border-style: groove;
+            border-top: 5px;
+            cursor: pointer;
+            font-size:1em;
+	    color:#fff;
+  	    float:left;
+	    padding:6px 9px 
+	    
+	    
+        }
+.Button2:hover {
+                box-shadow: 0 4px 6px 0 rgba(0,0,0,0.17),0 6px 8px 0 rgba(0,0,0,0.18);
+                background-color: #9999FF;
+                
+   }
+        
+
+
+</style>
+
+
+</body>
+</html>
